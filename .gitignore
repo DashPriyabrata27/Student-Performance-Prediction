@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Python Cache
+.pytest_cache/
+
+# Models
+models/*.pkl
+
+# Reports (Optional)
+reports/*.csv
+reports/*.md
+
+# Figures (Optional)
+figures/
+
+# Data
+data/02_cleaned/
+data/03_feature_engineered/
+data/04_processed/
+data/05_train/
+data/06_test/
+
+# Operating System
+.DS_Store
+Thumbs.db
